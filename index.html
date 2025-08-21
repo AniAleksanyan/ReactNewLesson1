@@ -1,0 +1,79 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div id="root"></div>
+        <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+        <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+        <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+        <script type="text/babel">
+            const root = ReactDOM.createRoot(document.getElementById('root'))
+
+            function StartLearn(){
+                return(
+                    <>
+                        <a href="#">Սկսե՛լ ուսումը</a>
+                    </>
+                )
+            }
+            
+            function Nav(){
+                return(
+                    <>
+                        <ul>    
+                            <li>Դասընթացներ</li>
+                            <li>Առավելություններ</li>
+                            <li>Թրեյներներ</li>
+                            <li>Մեր Մասին</li>
+                        </ul>
+                    </>
+                )
+            }
+
+            function Logo(params) {
+                return(
+                    <>
+                        <img src="https://smartcode.am/public/image/logo.png?v=1" alt="Smart Code Logo" title="Smart Code Logo" />
+                    </>
+                )
+            }
+            function Content(){
+                return(
+                    <div class="container" bis_skin_checked="1">
+                        <div class="header-info" bis_skin_checked="1">
+                            <h1><span>Սովորի՛ր</span> ծրագրավորում<br /><span>Դարձի՛ր</span> պահանջված մասնագետ</h1>
+                            <p>Որակյալ ուսուցում, անվճար պրակտիկա, երաշխավորված աշխատանք։</p>
+                            <div class="header-action" bis_skin_checked="1">
+                                <StartLearn />
+                                <a href="#video" class="but-play"><i class="far fa-play-circle"></i> Տեսանյութ</a>
+                            </div>
+                        </div>
+                        <img src="https://smartcode.am/public/image/header.svg" class="header-image" />
+                    </div>
+                )
+            }
+            function Header(){
+                return(
+                    <header>
+                        <Logo/>
+                        <Nav/>
+                        <StartLearn />
+                    </header>
+                )
+            }
+
+            function App() {
+                    return(
+                    <>
+                        <Header />
+                        <Content />
+                    </>
+                )
+            }
+
+            root.render(<App />);
+        </script>
+    </body>
+</html>
